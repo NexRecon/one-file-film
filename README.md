@@ -1,12 +1,15 @@
 # One HTML file can be a film
+
+**An interactive 3D film and a playable history of AI, in a single HTML file that works offline.**
+
+[![A golden face turning into butterflies, a growing tree, a cat, a sphere: moments from the film](docs/preview.gif)](https://nexrecon.github.io/one-file-film/)
+
+<h2 align="center"><a href="https://nexrecon.github.io/one-file-film/">▶&nbsp;Watch it live</a></h2>
+
 Few people know that a single HTML file can be a film, a lesson or a
 gift. It opens with one click. No app. No install.
 This film is one file: 3D, voice, music and interaction.
 Open it, download it, look inside, and make your own.
-
-[![Save my evening: a golden face turning into butterflies](docs/preview.jpg)](https://nexrecon.github.io/one-file-film/)
-
-**Watch it:** https://nexrecon.github.io/one-file-film/
 
 # ملف HTML واحد يمكن أن يكون فلمًا
 القليل يعرف أن ملف HTML واحدًا يمكن أن يكون فلمًا أو درسًا أو هدية.
